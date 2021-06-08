@@ -36,12 +36,12 @@ git clone https://github.com/wbthomason/packer.nvim\
 - Install language servers and prettier ( for autocompletion etc and code formatting , nodejs should be installed too!) , this usually 
   depends on the language support you want to add in your neovim config.
 
-** Installing Lsp Servers **
+- Install  Lsp Servers  
 
 
  - install the languages you want , check [nvim-LspInstall](https://github.com/kabouzeid/nvim-lspinstall)
  ```
-** example** - :LspInstall html
+   example  - :LspInstall html
 ```
 
 - To setup any language server ( which isnt supported by nvim-LspInstall) follow this guide https://github.com/neovim/nvim- 
