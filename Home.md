@@ -52,7 +52,7 @@ git clone https://github.com/wbthomason/packer.nvim\
 - NvChad uses neoformat , install the formatters for the language you want from [here](https://github.com/sbdchd/neoformat).
 - for example : to format html , css and js I just need prettier to be installer and its done! 
 <br><br>
-### # Guides to migrate your nvim configs to init.lua -
+###  Guides to migrate your nvim configs to init.lua -
 
 Give these a quick read if you want to learn basic lua configuring in neovim 
 - [learn lua](https://learnxinyminutes.com/docs/lua/)
