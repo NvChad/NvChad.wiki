@@ -36,7 +36,7 @@ git clone https://github.com/wbthomason/packer.nvim\
 - Install language servers and prettier ( for autocompletion etc and code formatting , nodejs should be installed too!) , this usually 
   depends on the language support you want to add in your neovim config.
 
-- Install  Lsp Servers  
+### - Install  Lsp Servers  
 
 
  - install the languages you want , check [nvim-LspInstall](https://github.com/kabouzeid/nvim-lspinstall)
@@ -47,6 +47,7 @@ git clone https://github.com/wbthomason/packer.nvim\
 - To setup any language server ( which isnt supported by nvim-LspInstall) follow this guide https://github.com/neovim/nvim- 
   lspconfig/blob/master/CONFIG.md
 <br><br>
+
 ## - Code Formating && Pretifying 
 
 - NvChad uses neoformat , install the formatters for the language you want from [here](https://github.com/sbdchd/neoformat).
