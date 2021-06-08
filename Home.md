@@ -23,4 +23,4 @@ Give these a quick read if you want to learn basic lua configuring in neovim
 - https://alpha2phi.medium.com/neovim-init-lua-e80f4f136030
 - https://oroques.dev/notes/neovim-init/
 - https://icyphox.sh/blog/nvim-lua/
-- https://github.com/rafamadriz/friendly-snippets/wiki
+ 
