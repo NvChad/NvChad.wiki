@@ -13,7 +13,7 @@ Welcome to the NvChad wiki!
 - The lua folder contains modules ( config files ) , in the example above anything.lua file in lua folder could be considered as a module.
 - The anything.lua file is supposed to have any neovim config written in lua , its like splitting the overall config into small bits and make it more organized , like one module for highlights and colors , another one for statusline and so on!.
 - To load or source that "anything" module (like making it load with init.lua ) ,add this is in init.lua : require "anything".
-
+<br><br>
 
 # Clone my setup -
 
@@ -46,12 +46,12 @@ git clone https://github.com/wbthomason/packer.nvim\
 
 - To setup any language server ( which isnt supported by nvim-LspInstall) follow this guide https://github.com/neovim/nvim- 
   lspconfig/blob/master/CONFIG.md
-
+<br><br>
 ## - Code Formating && Pretifying 
 
 - NvChad uses neoformat , install the formatters for the language you want from [here](https://github.com/sbdchd/neoformat).
 - for example : to format html , css and js I just need prettier to be installer and its done! 
-
+<br><br>
 ### # Guides to migrate your nvim configs to init.lua -
 
 Give these a quick read if you want to learn basic lua configuring in neovim 
