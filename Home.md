@@ -24,7 +24,7 @@ Welcome to the NvChad wiki!
 
 -   Manual installation   , incase the install.sh doesnt work for you :
 
-**  Install packer.nvim **
+###   Install packer.nvim 
 
 ```
 git clone https://github.com/wbthomason/packer.nvim\
