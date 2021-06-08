@@ -38,9 +38,9 @@ git clone https://github.com/wbthomason/packer.nvim\
 
  ** Installing Lsp Servers!**
 
-```
- install the languages you want , check [nvim-LspInstall](https://github.com/kabouzeid/nvim-lspinstall)
- 
+
+ - install the languages you want , check [nvim-LspInstall](https://github.com/kabouzeid/nvim-lspinstall)
+ ```
 ** example** - :LspInstall html
 ```
 
