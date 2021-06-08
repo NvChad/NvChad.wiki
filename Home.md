@@ -22,9 +22,9 @@ Welcome to the NvChad wiki!
 - If you're unable to change to onedark colorscheme for your terminal then just set your termina's bg color to #1e222a.
 - run the install.sh file (this might work only on nix systems) , this opens neovim (press enter or y to skip the errors , the errors will only show once).
 
--  **Manual installation ** , incase the install.sh doesnt work for you :
+-   Manual installation   , incase the install.sh doesnt work for you :
 
-**- Install packer.nvim**
+**  Install packer.nvim **
 
 ```
 git clone https://github.com/wbthomason/packer.nvim\
