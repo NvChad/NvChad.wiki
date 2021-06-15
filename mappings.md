@@ -57,3 +57,9 @@
 - leader <kbd> D </kbd> jumps to the definition
 - leader <kbd> w </kbd> + <kbd> q </kbd>list all the errors in a new buffer
 - leader <kbd> r </kbd> + <kbd> n </kbd> rename all instances of this definition (user functions and declaration)
+
+## Commenting 
+
+Space + / 
+
+(in normal and selected stuff in visual mode)
