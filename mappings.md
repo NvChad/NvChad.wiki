@@ -60,6 +60,6 @@
 
 ## Commenting 
 
-Space + / 
+- leader <kbd> / </kbd> toggle
 
 (in normal and selected stuff in visual mode)
