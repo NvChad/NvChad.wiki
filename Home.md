@@ -80,13 +80,3 @@ nvim_lsp.emmet_ls.setup {
 
 - nvim-treesitter usually adds the syntax highlighting based on the language, check the supported languages list [here](https://github.com/nvim-treesitter/nvim-treesitter#supported-languages)
 - Add the language (name) in the ensure_installed section of the lua/treesitter-nvim.lua file 
-
-##  Guides to migrate your nvim configs to init.lua  
-
-Give these a quick read if you want to learn basic lua configuring in neovim 
-- [learn lua](https://learnxinyminutes.com/docs/lua/)
-- https://github.com/nanotee/nvim-lua-guide
-- https://alpha2phi.medium.com/neovim-init-lua-e80f4f136030
-- https://oroques.dev/notes/neovim-init/
-- https://icyphox.sh/blog/nvim-lua/
- 
