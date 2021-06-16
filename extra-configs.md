@@ -1,8 +1,6 @@
 ## Emmet-ls lspconfig (lspconfig.lua)
 
 ```
--- Emmet-ls lspconfig ( put this at last in nvim-lspconfig.lua file)
-
 local nvim_lsp = require "lspconfig"
 local configs = require "lspconfig/configs"
 
