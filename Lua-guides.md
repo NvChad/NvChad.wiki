@@ -2,7 +2,7 @@ Its highly recommended to have basic lua knowledge before using NvChad since it 
 
 ## Learn lua 
 
-- Learn basic lua from (here)[https://learnxinyminutes.com/docs/lua/] and skip the 3.1 metatables.. section and inheritance section too.
+- Learn basic lua from https://learnxinyminutes.com/docs/lua/ and skip the 3.1 metatables.. section and inheritance section too.
 
 ## Guides to learn lua configuration for neovim 
 
