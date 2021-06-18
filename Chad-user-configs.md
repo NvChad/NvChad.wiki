@@ -1,4 +1,6 @@
-## Emmet-ls lspconfig (lspconfig.lua)
+This page is meant to have all specific user configs which arent included in NvChad's config but might be useful to some.
+
+## Emmet-ls lspconfig ( add in lspconfig.lua)
 
 ```
 local nvim_lsp = require "lspconfig"
