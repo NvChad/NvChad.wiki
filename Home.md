@@ -77,4 +77,4 @@ base16(base16.themes["onedark"], true)
 ```
 g.nvchad_theme = "gruvbox"
 local base16 = require "base16"
-base16(base16.themes["nvchad-softgruv"], true)```
+base16(base16.themes["nvchad-softgruv"], true)
