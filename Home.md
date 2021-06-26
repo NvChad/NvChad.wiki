@@ -59,3 +59,22 @@ git clone https://github.com/wbthomason/packer.nvim\
 
 - nvim-treesitter usually adds the syntax highlighting based on the language, check the supported languages list [here](https://github.com/nvim-treesitter/nvim-treesitter#supported-languages)
 - Add the language (name) in the ensure_installed section of the lua/treesitter-nvim.lua file 
+
+## Themes
+
+- NvChad comes with two themes : onedark and gruvbox 
+- The lua/themes folder contains the theme files , each theme file has a table ( lua table ) containing some hex colors.
+- Theme can be set in the init.lua file.
+- Default theme is onedark. (set onedark)
+
+```
+g.nvchad_theme = "onedark"
+local base16 = require "base16"
+base16(base16.themes["onedark"], true)
+```
+- Set gruvchad ( modified version of gruvbox material made for NvChad)
+
+```
+g.nvchad_theme = "gruvbox"
+local base16 = require "base16"
+base16(base16.themes["nvchad-softgruv"], true)```
