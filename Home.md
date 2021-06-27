@@ -78,3 +78,39 @@ base16(base16.themes["onedark"], true)
 g.nvchad_theme = "gruvbox"
 local base16 = require "base16"
 base16(base16.themes["nvchad-softgruv"], true)
+
+## Submitting your own themes 
+
+- NvChad is depended on 3 things for the themes : 
+
+```
+1. The base16 plugin's colorschemes for syntax highlighting only
+2. The theme files in lua/themes folder ( These manage overall colors for NvChad like statusline , tabline , file tree colors etc)
+3. The terminal's BG color should be set according to the theme's BG for SURE! for example in nord theme the bg color is #2E3440 , 
+   so set your terminal's bg color to this. Since NvChad just uses the terminal's bg color! If It had some color set already like 
+
+   hi Normal guibg=#2E3440 then this will kill the transparency for neovim! :( 
+
+   So NvChad uses no color for Normal and just uses terminal bg color , if the terminal's transparent then nvchad is transparent too. 
+   Anyways you can change this behaviour tho , check highlights.lua config.   
+```
+
+ (PART 1)
+- Making your own theme is very very easy. You have to check the lua/themes folder , for now it just has onedark.lua and gruvbox.lua.
+- create another file in the themes folder example , chad.lua .
+- copy all of the config from onedark.lua or gruvbox.lua , to chad.lua
+- Now change all the 29 hex colors in the colors table , dont change the variable names in the table or you'll break everything!
+- Those hex colors must match the theme you want like nordish color palettes etc.
+- Ok now once the chad.lua has all sexy colors set then go to init.lua and set the theme: 
+  ```g.nvchad_theme = "chad" ```
+ 
+ (PART 2)
+
+- Go to [repo](https://github.com/siduck76/nvim-base16.lua/blob/master/lua/base16.lua#L345)
+- If you want nord syntax highlighting for chad.lua then just search "nord" in that repo , confirm that nord is named as nord only 
+- Go to init.lua
+```base16(base16.themes["nord"], true)```
+
+ (PART 3)
+
+- Set Bg color on your terminal , done :) 
