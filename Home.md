@@ -82,7 +82,8 @@ git clone https://github.com/wbthomason/packer.nvim\
 
    So NvChad uses no color for Normal and just uses terminal bg color , if the terminal's transparent then nvchad is transparent too. 
    Anyways you can change this behaviour tho , check highlights.lua config.   
- 
+
+
 
  (PART 1)
 - Making your own theme is very very easy. You have to check the lua/themes folder , for now it just has onedark.lua and gruvbox.lua.
@@ -103,3 +104,7 @@ git clone https://github.com/wbthomason/packer.nvim\
  (PART 3)
 
 - Set Bg color on your terminal , done :) 
+
+ (PART 4)
+
+- The colors table in chad.lua is then used by highlights.lua , statusline.lua and file-icons.lua so make sure all the colors are pretty! 
