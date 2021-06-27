@@ -66,23 +66,7 @@ git clone https://github.com/wbthomason/packer.nvim\
 - The lua/themes folder contains the theme files , each theme file has a table ( lua table ) containing some hex colors.
 - Theme can be set in the init.lua file.
 - Default theme is onedark. (set onedark)
-
-```
-g.nvchad_theme = "onedark"
-local base16 = require "base16"
-base16(base16.themes["onedark"], true)
-
-set terminal bg to #1e222a
-```
-- Set gruvchad ( modified version of gruvbox material made for NvChad)
-
-```
-g.nvchad_theme = "gruvbox"
-local base16 = require "base16"
-base16(base16.themes["nvchad-softgruv"], true)
-
-set terminal bg to #222526
-```
+- set [themes](https://github.com/siduck76/NvChad/wiki/Themes)
 
 # Submitting your own themes 
 
