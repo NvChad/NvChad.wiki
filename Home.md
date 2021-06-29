@@ -17,6 +17,7 @@ Welcome to the NvChad wiki!
 
 # Clone my setup 
 
+(This might work on *nix systems only)
 - Install neovim-nightly , also use a nerdfont on your terminal.
 - Use these [colors](https://github.com/siduck76/dotfiles/blob/master/thinkpad/.Xresources) for your terminal , Its in xresources format so it'd would be easier to use a terminal that supports xresources like st , urxvt , xterm , My [st build](https://github.com/siduck76/st).
 - If you're unable to change to onedark colorscheme for your terminal then just set your terminal's bg color to #1e222a.
@@ -36,6 +37,8 @@ git clone https://github.com/wbthomason/packer.nvim\
 - Open neovim and press enter to skip the error for now and type :PackerInstall 
 - Install language servers and prettier ( for autocompletion etc and code formatting , nodejs should be installed too!) , this usually 
   depends on the language support you want to add in your neovim config.
+
+[for WINDOWS](https://github.com/siduck76/NvChad/issues/93#issuecomment-870517850) 
 
 ### - Install  Lsp Servers  
 
