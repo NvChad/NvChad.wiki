@@ -52,6 +52,10 @@ git clone https://github.com/wbthomason/packer.nvim\
   lspconfig/blob/master/CONFIG.md
 <br><br>
 
+## - Dashboard
+
+- Dashboard is hidden by default i.e it wont show on the startup screen unless you call it via its mapping ( space + d + b ) , anyways you can enable it , [check](https://github.com/siduck76/NvChad/issues/100#issuecomment-869091317)
+
 ## - Code Formating && Pretifying 
 
 - NvChad uses neoformat , install the formatters for the language you want from [here](https://github.com/sbdchd/neoformat).
