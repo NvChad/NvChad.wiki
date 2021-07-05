@@ -101,6 +101,10 @@ git clone https://github.com/wbthomason/packer.nvim\
 - Ok now once the chad.lua has all sexy colors set then go to init.lua and set the theme: 
   ```g.nvchad_theme = "chad"  ```
  
+- If you dont understand the variables under the colors table of your theme , just cd into your nvim config and search the variable ( space + f + w ) and check wherever its used! 
+
+<img src="https://user-images.githubusercontent.com/59060246/124415092-b5702280-dd71-11eb-8cd6-48555e5baedd.png">
+<br>
  (PART 2)
 
 - Go to [repo](https://github.com/siduck76/nvim-base16.lua/blob/master/lua/base16.lua#L345)
