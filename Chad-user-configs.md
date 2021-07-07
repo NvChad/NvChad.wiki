@@ -25,9 +25,12 @@ nvim_lsp.emmet_ls.setup {
 ## Rainbow parenthesis ( treesitter stuff)
 
 (pluginlist.lua file)
-```use {"p00f/nvim-ts-rainbow", event = "BufRead"}
 
-( treesitter config ,  ts_config.setup section**)
+```
+use {"p00f/nvim-ts-rainbow", event = "BufRead"}
+
+( treesitter config , ts_config.setup section**)
+
   rainbow = {
             enable = true,
             extended_mode = true,
