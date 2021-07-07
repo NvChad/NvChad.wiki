@@ -21,3 +21,17 @@ nvim_lsp.emmet_ls.setup {
     on_attach = on_attach
 }
 ```
+
+## Rainbow parenthesis ( treesitter stuff)
+
+```   -- put in pluginlist.lua
+use {"p00f/nvim-ts-rainbow", event = "BufRead"}
+```
+
+( add it in treesitter config ,  ts_config.setup section**)
+
+``` rainbow = {
+            enable = true,
+            extended_mode = true,
+            max_file_lines = 1000
+        }```
