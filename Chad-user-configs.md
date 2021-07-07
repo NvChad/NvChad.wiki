@@ -27,13 +27,13 @@ nvim_lsp.emmet_ls.setup {
 (pluginlist.lua file)
 
 ```
-use {"p00f/nvim-ts-rainbow", event = "BufRead"}
+use {"p00f/nvim-ts-rainbow", event = "BufRead"} run :PackerSync
 
 ( treesitter config , ts_config.setup section**)
 
-  rainbow = {
-            enable = true,
-            extended_mode = true,
-            max_file_lines = 1000
-     }
+rainbow = {
+     enable = true,
+     extended_mode = true,
+     max_file_lines = 1000
+ }
 ```
