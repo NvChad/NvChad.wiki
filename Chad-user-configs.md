@@ -22,7 +22,7 @@ nvim_lsp.emmet_ls.setup {
 }
 ```
 
-## Rainbow parenthesis ( treesitter stuff)
+## Rainbow parenthesis  
 
 (pluginlist.lua file)
 
