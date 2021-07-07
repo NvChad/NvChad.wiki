@@ -37,3 +37,4 @@ rainbow = {
      max_file_lines = 1000
  }
 ```
+check [nvim-ts-rainbow](https://github.com/p00f/nvim-ts-rainbow) for better config
