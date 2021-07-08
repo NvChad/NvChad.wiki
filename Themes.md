@@ -17,3 +17,12 @@ base16(base16.themes["nvchad-softgruv"], true)
 
 set terminal bg to #222526
 ```
+
+# Tomorrow-night
+
+```
+g.nvchad_theme = "tomorrow-night"
+base16(base16.themes["tomorrow-night"], true)
+
+set terminal bg to #1d1f21
+```
