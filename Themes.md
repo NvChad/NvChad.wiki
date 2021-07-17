@@ -3,8 +3,6 @@
 ```
 g.nvchad_theme = "onedark"
 base16(base16.themes["onedark"], true)
-
-set terminal bg to #1e222a
 ```
 
 # gruvbox 
@@ -14,8 +12,6 @@ set terminal bg to #1e222a
 
 g.nvchad_theme = "gruvbox"
 base16(base16.themes["nvchad-softgruv"], true)
-
-set terminal bg to #222526
 ```
 
 # Tomorrow-night
@@ -23,6 +19,13 @@ set terminal bg to #222526
 ```
 g.nvchad_theme = "tomorrow-night"
 base16(base16.themes["tomorrow-night"], true)
+```
 
-set terminal bg to #1d1f21
+# nord
+
+```
+# modified version of nord
+
+g.nvchad_theme = "nord"
+base16(base16.themes["nvchad-nord"], true)
 ```
