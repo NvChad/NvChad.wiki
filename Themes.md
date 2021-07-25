@@ -29,3 +29,13 @@ base16(base16.themes["tomorrow-night"], true)
 g.nvchad_theme = "nord"
 base16(base16.themes["nvchad-nord"], true)
 ```
+
+# Javacafe
+
+
+```
+# modified version of nord
+
+g.nvchad_theme = "javacafe"
+base16(base16.themes["javacafe"], true)
+```
