@@ -19,9 +19,6 @@ Welcome to the NvChad wiki!
 
 (*nix systems only)
 - Install neovim 0.5 , also use a nerdfont on your terminal.
-- Use these [colors](https://github.com/siduck76/dotfiles/blob/master/thinkpad/.Xresources) for your terminal , Its in xresources format so it'd would be easier to use a terminal that supports xresources like st , urxvt , xterm , My [st build](https://github.com/siduck76/st).
-- If you're unable to change to onedark colorscheme for your terminal then just set your terminal's bg color to #1e222a.
-- The install.sh script will delete old neovim config so backup!!
 - run the install.sh file (this might work only on nix systems) , this opens neovim (press enter or y to skip the errors , the errors will only show once).
 
 -   Manual installation   , incase the install.sh doesnt work for you :
