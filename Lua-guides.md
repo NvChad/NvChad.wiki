@@ -6,4 +6,4 @@ Its highly recommended to have basic lua knowledge before using NvChad since it 
 
 ## Lua configuration for nvim
 
-- https://github.com/nanotee/nvim-lua-guide
+- https://github.com/nanotee/nvim-lua-guide ( learn converting vimscript stuff in lua )
