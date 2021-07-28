@@ -11,7 +11,7 @@ base16(base16.themes["onedark"], true)
 # modified version of gruvbox material made for NvChad
 
 g.nvchad_theme = "gruvbox"
-base16(base16.themes["nvchad-softgruv"], true)
+base16(base16.themes["gruvchad"], true)
 ```
 
 # Tomorrow-night
@@ -27,7 +27,7 @@ base16(base16.themes["tomorrow-night"], true)
 # modified version of nord
 
 g.nvchad_theme = "nord"
-base16(base16.themes["nvchad-nord"], true)
+base16(base16.themes["nordchad"], true)
 ```
 
 # Javacafe
