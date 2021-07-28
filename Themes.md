@@ -27,7 +27,7 @@ base16(base16.themes["tomorrow-night"], true)
 # modified version of nord
 
 g.nvchad_theme = "nord"
-base16(base16.themes["nordchad"], true)
+base16(base16.themes["norchad"], true)
 ```
 
 # Javacafe
