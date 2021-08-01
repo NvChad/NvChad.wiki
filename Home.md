@@ -73,17 +73,16 @@ g.auto_save = true
 ```
 
 ## Themes
-- NvChad comes with two themes : onedark and gruvbox 
+- NvChad comes with multiple themes. 
 - The lua/themes folder contains the theme files , each theme file has a table ( lua table ) containing some hex colors.
 - Theme can be set in the init.lua file.
-- Default theme is onedark. (set onedark)
-- set [themes](https://github.com/siduck76/NvChad/wiki/Themes)
+- Default theme is onedark.  
+- use space + t + h to switch themes!
 
 # Submitting your own themes 
 
 - NvChad is depended on 3 things for the themes : 
 
- 
 1. The base16 plugin's colorschemes for syntax highlighting only
 2. The theme files in lua/themes folder ( These manage overall UI colors for NvChad like statusline , tabline , file tree colors etc)
 
