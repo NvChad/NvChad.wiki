@@ -2,7 +2,7 @@ This page is meant to have all specific user configs which arent included in NvC
 
 ## Emmet-ls lspconfig ( add in lspconfig.lua)
 
-```
+```lua
 local nvim_lsp = require "lspconfig"
 local configs = require "lspconfig/configs"
 
@@ -26,7 +26,7 @@ nvim_lsp.emmet_ls.setup {
 
 (pluginlist.lua file)
 
-```
+```lua
 use {"p00f/nvim-ts-rainbow", event = "BufRead"} run :PackerSync
 
 ( treesitter config , ts_config.setup section**)
