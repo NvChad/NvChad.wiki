@@ -41,6 +41,8 @@ rainbow = {
 
 check [nvim-ts-rainbow](https://github.com/p00f/nvim-ts-rainbow) for better config
 
+## Java LSP Jdtls (bare bones) configuration
+
 With recent [lspconfig PR](https://github.com/neovim/nvim-lspconfig/commit/d2e6bd6a8b9ce6c36e44062c8eddc24ca2eb12ab) installing JDTLS was simplified with lspconfig. 
 
 Steps to install in NvChad.
