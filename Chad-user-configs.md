@@ -60,3 +60,16 @@ echo export JDTLS_HOME="$XDG_DATA_HOME/nvim/lspinstall/java >> $ZDOTDIR/.zshrc"
 4) Confirm installation was successful by entering a java buffer. <br>
 
 This provides minimal jdtls functionality. To extract the most out of this language server check out [nvim-jdtls](https://github.com/mfussenegger/nvim-jdtls).
+
+## Lualine (galaxyline alternative)
+[hoob3rt/lualine.nvim](https://github.com/hoob3rt/lualine.nvim) - check out the repository for more info.<br>
+Setup instructions:
+1) Create lualine.lua under plugins directory and paste the configurations below.
+2) Replace galaxyline contents from 
+Sample config: [lualine.lua (with packer config)](https://pastebin.com/GAqjd1YU)<br>
+Onedark theme sample images:
+
+With lsp attached `Normal Mode`.
+![with lsp attached](https://i.ibb.co/qykJfDF/screenshot-2021-08-02-15-39-57.png)
+With lsp detached `Visual Mode`.
+![without lsp attached](https://i.ibb.co/6y77Mx9/screenshot-2021-08-02-15-48-17.png)
