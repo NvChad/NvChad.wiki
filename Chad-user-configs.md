@@ -73,3 +73,7 @@ With lsp attached `Normal Mode`.
 ![with lsp attached](https://i.ibb.co/qykJfDF/screenshot-2021-08-02-15-39-57.png)
 With lsp detached `Visual Mode`.
 ![without lsp attached](https://i.ibb.co/6y77Mx9/screenshot-2021-08-02-15-48-17.png)
+
+## zsh-completion ( compe )
+
+[check](https://github.com/siduck76/NvChad/pull/209/files)
