@@ -76,4 +76,4 @@ With lsp detached `Visual Mode`.
 
 ## zsh-completion ( compe )
 
-[check](https://github.com/siduck76/NvChad/pull/209/files)
+[Edit pluginlist.lua and compe.lua](https://github.com/siduck76/NvChad/pull/209/files)
