@@ -77,3 +77,80 @@ With lsp detached `Visual Mode`.
 ## zsh-completion ( compe )
 
 [Edit pluginlist.lua and compe.lua](https://github.com/siduck76/NvChad/pull/209/files)
+
+## Tmux integration in Vim buffers ( now in lua! )
+['aserowy/tmux.nvim'](https://github.com/aserowy/tmux.nvim) - check out the repo for more info.<br>
+**Requirements:** nvim >= 0.5, tmux >= 3.2 <br>
+**What does it do:**<br>
+Allows seamless movement between tmux/vim windows and panes, resizing them with simple vim keybindings (C-hjkl for movement and A-hjkl for resizing). <br>
+
+**How to set up:** <br>
+Create a tmux.lua in plugins folder.
+
+```lua
+-- Configuration for tmux integration
+local present, tmux = pcall(require, "tmux")
+if not present then
+    return
+end
+
+tmux.setup({
+    copy_sync = {
+        enable = false, -- since clipboard is set to unnamed already
+    },
+    navigation = {
+        enable_default_keybindings = true, -- enables c-hjkl for navigation
+    },
+    resize = {
+        enable_default_keybindings = true, -- enables alt/option-hjkl for resizing 
+    }
+})
+```
+In plugList.lua add the following:
+
+```lua
+use {
+    "aserowy/tmux.nvim",
+    config = function()
+      require "plugins.tmux"
+    end
+} 
+```   
+
+In mappings.lua add the following:
+```lua
+map("n", "C-h", [[<Cmd>lua require("tmux").move_left()<CR>]], opt)
+map("n", "C-j", [[<Cmd>lua require("tmux").move_bottom()<CR>]], opt)
+map("n", "C-k", [[<Cmd>lua require("tmux").move_top()<CR>]], opt)
+map("n", "C-l", [[<Cmd>lua require("tmux").move_right()<CR>]], opt)
+
+map("n", "M-h", [[<Cmd>lua require("tmux").resize_left()<CR>]], opt)
+map("n", "M-j", [[<Cmd>lua require("tmux").resize_bottom()<CR>]], opt)
+map("n", "M-k", [[<Cmd>lua require("tmux").resize_top()<CR>]], opt)
+map("n", "M-l", [[<Cmd>lua require("tmux").resize_right()<CR>]], opt)
+```
+In your .tmux.conf add the following:
+```yaml
+is_vim="ps -o state= -o comm= -t '#{pane_tty}' | grep -iqE '^[^TXZ ]+ +(\\S+\\/)?g?(view|n?vim?x?)(diff)?$'"
+
+bind-key -n 'C-h' if-shell "$is_vim" 'send-keys C-h' 'select-pane -L'
+bind-key -n 'C-j' if-shell "$is_vim" 'send-keys C-j' 'select-pane -D'
+bind-key -n 'C-k' if-shell "$is_vim" 'send-keys C-k' 'select-pane -U'
+bind-key -n 'C-l' if-shell "$is_vim" 'send-keys C-l' 'select-pane -R'
+
+bind-key -T copy-mode-vi 'C-h' select-pane -L
+bind-key -T copy-mode-vi 'C-j' select-pane -D
+bind-key -T copy-mode-vi 'C-k' select-pane -U
+bind-key -T copy-mode-vi 'C-l' select-pane -R
+
+bind -n 'M-h' if-shell "$is_vim" 'send-keys M-h' 'resize-pane -L 1'
+bind -n 'M-j' if-shell "$is_vim" 'send-keys M-j' 'resize-pane -D 1'
+bind -n 'M-k' if-shell "$is_vim" 'send-keys M-k' 'resize-pane -U 1'
+bind -n 'M-l' if-shell "$is_vim" 'send-keys M-l' 'resize-pane -R 1'
+
+bind-key -T copy-mode-vi M-h resize-pane -L 1
+bind-key -T copy-mode-vi M-j resize-pane -D 1
+bind-key -T copy-mode-vi M-k resize-pane -U 1
+bind-key -T copy-mode-vi M-l resize-pane -R 1
+
+```
