@@ -15,27 +15,45 @@ Welcome to the NvChad wiki!
 - To load or source that "anything" module (like making it load with init.lua ) ,add this is in init.lua : require "anything".
 <br><br>
 
-# Clone my setup 
+# Clone my setup
 
 (*nix systems only)
-- Install neovim 0.5 , also use a nerdfont on your terminal.
-- run the install.sh file (this might work only on nix systems) , this opens neovim (press enter or y to skip the errors , the errors will only show once).
 
--   Manual installation   , incase the install.sh doesnt work for you :
+## Prerequisites
 
-###   Install packer.nvim 
++ Install neovim 0.5+
++ [Optionally] a [Nerdfont](https://github.com/ryanoasis/nerd-fonts) on your terminal.
+
+## Dependencies
++ `git`
++ `curl` (only for automatic installation)
++ Node.js
+
+## Automatic Installation
+
+```
+curl -s https://raw.githubusercontent.com/siduck76/NvChad/main/install.sh > installer.sh && bash installer.sh --install && rm -rf installer.sh
+```
+
+This will install NvChad, and afterwards open NeoVim (press `Enter` or `y` to skip the errors, they will only appear once).
+
+## Manual Installation
+
+(Use only if the install script didn't work)
+
++ Install packer.nvim (the plugin manager)
 
 ```
 git clone https://github.com/wbthomason/packer.nvim\
  ~/.local/share/nvim/site/pack/packer/start/packer.nvim
 ```
 
-- copy lua folder and init.lua into ~/.config/nvim.
-- Open neovim and press enter to skip the error for now and type :PackerInstall 
-- Install language servers and prettier ( for autocompletion etc and code formatting , nodejs should be installed too!) , this usually 
-  depends on the language support you want to add in your neovim config.
++ Clone this repository (`git clone https://github.com/siduck76/NvChad.git`)
+- Copy the `lua` directory and the `init.lua` file to `$HOME/.config/nvim/`.
+- Open NeoVim and press `Enter` to skip the errors for now and type `:PackerInstall`
+- Install language servers and [prettier](https://github.com/prettier/prettier), this usually depends on the language support you want to add in your NeoVim config.
 
-[for WINDOWS](https://github.com/siduck76/NvChad/issues/93#issuecomment-870517850) 
+([For Windows](https://github.com/siduck76/NvChad/issues/93#issuecomment-870517850))
 
 ### Install  Lsp Servers  
 
