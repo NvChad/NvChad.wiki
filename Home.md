@@ -31,7 +31,7 @@ Welcome to the NvChad wiki!
 
 ## Automatic Installation
 
-```
+```bash
 curl -s https://raw.githubusercontent.com/siduck76/NvChad/main/install.sh > installer.sh && bash installer.sh --install && rm -rf installer.sh
 ```
 
@@ -43,7 +43,7 @@ This will install NvChad, and afterwards open NeoVim (press `Enter` or `y` to sk
 
 + Install packer.nvim (the plugin manager)
 
-```
+```bash
 git clone https://github.com/wbthomason/packer.nvim\
  ~/.local/share/nvim/site/pack/packer/start/packer.nvim
 ```
@@ -58,9 +58,9 @@ git clone https://github.com/wbthomason/packer.nvim\
 ### Install  Lsp Servers  
 
 
- - install the languages you want , check [nvim-LspInstall](https://github.com/kabouzeid/nvim-lspinstall)
- ```
-   example  - :LspInstall html
+ - install the languages you want , check [nvim-LspInstall](https://github.com/kabouzeid/nvim-lspinstall)<br>
+```vim
+:LspInstall html " example
 ```
 
 - To setup any language server ( which isnt supported by nvim-LspInstall) follow this guide https://github.com/neovim/nvim- 
@@ -86,7 +86,7 @@ git clone https://github.com/wbthomason/packer.nvim\
 
 In options.lua
 
-``` 
+```lua
 g.auto_save = true 
 ```
 
