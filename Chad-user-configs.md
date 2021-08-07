@@ -65,7 +65,13 @@ This provides minimal jdtls functionality. To extract the most out of this langu
 [hoob3rt/lualine.nvim](https://github.com/hoob3rt/lualine.nvim) - check out the repository for more info.<br>
 Setup instructions:
 1) Create lualine.lua under plugins directory and paste the configurations below.
-2) Replace galaxyline contents from 
+2) Replace galaxyline’s packer configurations with lualine. Provided at the same config).
+
+It’s advised to recompile packer:
+ - rm -r -f nvim/plugin
+ - PackerSync -> PackerCompile
+
+ 
 Sample config: [lualine.lua (with packer config)](https://pastebin.com/GAqjd1YU)<br>
 Onedark theme sample images:
 
