@@ -90,44 +90,30 @@ In options.lua
 g.auto_save = true 
 ```
 
-## Themes
-- NvChad comes with multiple themes. 
+## Themes 
 - The lua/themes folder contains the theme files , each theme file has a table ( lua table ) containing some hex colors.
-- Theme can be set in the init.lua file.
 - Default theme is onedark.  
 - use space + t + h to switch themes!
 
 # Submitting your own themes 
 
-- NvChad is depended on 3 things for the themes : 
+- NvChad is depended on 2 things for the themes : 
 
-1. The base16 plugin's colorschemes for syntax highlighting only
-2. The theme files in lua/themes folder ( These manage overall UI colors for NvChad like statusline , tabline , file tree colors etc)
+1. The nvim-base16 plugin's colorschemes for syntax highlighting only.
+2. The theme files in lua/themes folder (These manage overall UI colors except syntax for NvChad like statusline , bufferline , file tree colors etc)
 
  (PART 1)
-- Making your own theme is very very easy. You have to check the lua/themes folder , for now it just has onedark.lua and gruvbox.lua.
-- create another file in the themes folder example , chad.lua .
-- copy all of the config from onedark.lua or gruvbox.lua , to chad.lua
+- Making your own theme is very very easy. You have to check the lua/themes folder.
+- create another file in the themes folder example - chad.lua .
+- copy all content from any theme in the themes folder to chad.lua
 - Now change all the 29 hex colors in the colors table , dont change the variable names in the table or you'll break everything!
 - Those hex colors must match the theme you want like nordish color palettes etc.
-- Ok now once the chad.lua has all sexy colors set then go to init.lua and set the theme: 
-  ```g.nvchad_theme = "chad"  ```
- 
+
 - If you dont understand the variables under the colors table of your theme , just cd into your nvim config and search the variable ( space + f + w ) and check wherever its used! 
 
 <img src="https://user-images.githubusercontent.com/59060246/124415092-b5702280-dd71-11eb-8cd6-48555e5baedd.png">
 <br>
  (PART 2)
 
-- Go to [repo](https://github.com/siduck76/nvim-base16.lua/blob/master/lua/base16.lua#L345)
-- If you want nord syntax highlighting for chad.lua then just search "nord" in that repo , confirm that nord is named as nord only 
-- Go to init.lua
-```base16(base16.themes["nord"], true) ```
-
- (PART 3)
-
-- Set Bg color on your terminal , done :) 
-
- (PART 4)
-
-- The colors table in chad.lua is then used by highlights.lua , statusline.lua and file-icons.lua so make sure all the colors are pretty! 
+- Go to [repo](https://github.com/siduck76/nvim-base16.lua/tree/master/lua/themes)
+- Create chad.lua with proper colors!
