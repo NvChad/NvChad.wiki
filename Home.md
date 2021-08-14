@@ -70,7 +70,7 @@ git clone https://github.com/wbthomason/packer.nvim\
 
 - Dashboard is hidden by default i.e it wont show on the startup screen unless you call it via its mapping ( space + d + b ) , anyways you can enable it , [check](https://github.com/siduck76/NvChad/issues/100#issuecomment-869091317)
 
-## Code Formating && Pretifying 
+## Code Formating 
 
 - NvChad uses neoformat , install the formatters for the language you want from [here](https://github.com/sbdchd/neoformat).
 - for example : to format html , css and js I just need prettier to be installer and its done! 
