@@ -9,7 +9,7 @@
 1. The nvim-base16 plugin's colorschemes for syntax highlighting only.
 2. The theme files in lua/themes folder (These manage overall UI colors except syntax for NvChad like statusline , bufferline , file tree colors etc)
 
- (PART 1)
+## (PART 1)
 - Making your own theme is very very easy. You have to check the lua/themes folder.
 - create another file in the themes folder example - chad.lua .
 - copy all content from any theme in the themes folder to chad.lua
@@ -21,6 +21,6 @@
 <img src="https://user-images.githubusercontent.com/59060246/124415092-b5702280-dd71-11eb-8cd6-48555e5baedd.png">
 <br>
 
- (PART 2)
+## (PART 2)
 - Go to [repo](https://github.com/siduck76/nvim-base16.lua/tree/master/lua/themes)
 - Create chad.lua with proper colors!
