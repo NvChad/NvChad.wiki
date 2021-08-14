@@ -1,5 +1,3 @@
-
-## Themes 
 - The lua/themes folder contains the theme files , each theme file has a table ( lua table ) containing some hex colors.
 - Default theme is onedark.  
 - use space + t + h to switch themes!
