@@ -22,7 +22,7 @@ Welcome to the NvChad wiki!
 ## Prerequisites
 
 + Install neovim 0.5+
-+ [Optionally] a [Nerdfont](https://github.com/ryanoasis/nerd-fonts) on your terminal.
++ A [Nerdfont](https://github.com/ryanoasis/nerd-fonts) on your terminal.
 
 ## Dependencies
 + `git`
