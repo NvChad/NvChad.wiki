@@ -60,7 +60,7 @@ git clone https://github.com/wbthomason/packer.nvim\
 
  - install the languages you want , check [nvim-LspInstall](https://github.com/kabouzeid/nvim-lspinstall)<br>
 ```vim
-:LspInstall html " example
+:LspInstall html
 ```
 
 - To setup any language server ( which isnt supported by nvim-LspInstall) follow this guide https://github.com/neovim/nvim- 
