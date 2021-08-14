@@ -15,6 +15,7 @@
 - copy all content from any theme in the themes folder to chad.lua
 - Now change all the 29 hex colors in the colors table , dont change the variable names in the table or you'll break everything!
 - Use a [tool](https://siduck76.github.io/hex-tools/) to lighten or darken hex colors.
+- For example : from black to light_grey ( in your colors table of chad.lua ) black color is the main color here , and the rest of the colors are just its lightened ( like lighten a color by 10 ) colors!.
 - Those hex colors must match the theme you want like nordish color palettes etc.
 
 - If you dont understand the variables under the colors table of your theme , just cd into your nvim config and search the variable ( space + f + w ) and check wherever its used! 
