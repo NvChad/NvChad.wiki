@@ -31,28 +31,10 @@ Welcome to the NvChad wiki!
 
 ## Automatic Installation
 
-```bash
-curl -s https://raw.githubusercontent.com/siduck76/NvChad/main/install.sh > installer.sh && bash installer.sh --install && rm -rf installer.sh
 ```
-
-This will install NvChad, and afterwards open NeoVim (press `Enter` or `y` to skip the errors, they will only appear once).
-
-## Manual Installation
-
-(Use only if the install script didn't work)
-
-+ Install packer.nvim (the plugin manager)
-
-```bash
-git clone https://github.com/wbthomason/packer.nvim\
- ~/.local/share/nvim/site/pack/packer/start/packer.nvim
+clone git@github.com:NvChad/NvChad.git ~/.config/nvim --depth 10 && nvim +PackerSync
 ```
-
-+ Clone this repository (`git clone https://github.com/siduck76/NvChad.git`)
-- Copy the `lua` directory and the `init.lua` file to `$HOME/.config/nvim/`.
-- Open NeoVim and press `Enter` to skip the errors for now and type `:PackerInstall`
-- Install language servers and [prettier](https://github.com/prettier/prettier), this usually depends on the language support you want to add in your NeoVim config.
-
+ 
 ([For Windows](https://github.com/siduck76/NvChad/issues/93#issuecomment-870517850))
 
 ### Install  Lsp Servers  
