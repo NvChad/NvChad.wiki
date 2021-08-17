@@ -36,6 +36,13 @@ git clone git@github.com:NvChad/NvChad.git ~/.config/nvim --depth 10 && nvim +Pa
  
 ([For Windows](https://github.com/siduck76/NvChad/issues/93#issuecomment-870517850))
 
+
+### Uninstall 
+
+```
+rm -rf ~/.local/share/nvim && ~/.config/nvim
+```
+
 ### Install  Lsp Servers  
 
  - install the languages you want , check [nvim-LspInstall](https://github.com/kabouzeid/nvim-lspinstall)<br>
