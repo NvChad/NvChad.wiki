@@ -26,13 +26,12 @@ Welcome to the NvChad wiki!
 
 ## Dependencies
 + `git`
-+ `curl` (only for automatic installation)
 + Node.js
 
 ## Automatic Installation
 
 ```
-clone git@github.com:NvChad/NvChad.git ~/.config/nvim --depth 10 && nvim +PackerSync
+git clone git@github.com:NvChad/NvChad.git ~/.config/nvim --depth 10 && nvim +PackerSync
 ```
  
 ([For Windows](https://github.com/siduck76/NvChad/issues/93#issuecomment-870517850))
