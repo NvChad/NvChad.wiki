@@ -1,5 +1,6 @@
 Welcome to the NvChad wiki!
 
+NOTE : THIS IS GOING TO MOVE TO A DOCS SITE SO WATCHOUT
 # Config structure
 
 ```
