@@ -1,1 +1,1 @@
- Docs and stuff have been moved to : https://nvchad.github.io/
+ Docs been moved to : https://nvchad.github.io/
